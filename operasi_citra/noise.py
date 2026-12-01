@@ -1,3 +1,4 @@
+# fungsi noise citra
 """
 noise.py - Menu Noise
 
