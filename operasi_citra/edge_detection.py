@@ -1,3 +1,4 @@
+# Fungsi operasi deteksi tepi citra
 """
 edge_detection.py - Menu Edge Detection
 
